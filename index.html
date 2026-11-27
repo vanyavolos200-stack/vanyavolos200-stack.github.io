@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <title>Слайдер зображень</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <h2 align="center">Комп'ютерний сервіс &laquo;Байт&raquo;</h2>
+    <div class="slider_container">
+        <div class="myslide fade">
+            <img src="img/komp.png" style="width:100%" alt="">
+            <div class="text">Ремонт комп'ютерів</div>
+        </div>
+        <div class="myslide fade">
+            <img src="img/nout.png" style="width:100%" alt="">
+            <div class="text">Чистка ноутбуків</div>
+        </div>
+        <div class="myslide fade">
+            <img src="img/printer.png" style="width:100%" alt="">
+            <div class="text">Заправка картриджів</div>
+        </div>
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    <br>
+    <div style="text-align:center;">
+        <span class="slider_pointer" onclick="currentSlide(1)"></span>
+        <span class="slider_pointer" onclick="currentSlide(2)"></span>
+        <span class="slider_pointer" onclick="currentSlide(3)"></span>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
